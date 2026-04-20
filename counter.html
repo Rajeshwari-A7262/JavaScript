@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Counter: <span id="count-value">0</span>  </h2>
+        <button id="add-btn"> Increase Count </button>
+         <h3> Counter: <span id="value">100</span>   </h3>
+        <button id="btn"> Decrease Count</button>
+
+
+        <script>
+            let count=0;
+            const countDisplay=document.querySelector("#count-value");
+            const button=document.querySelector("#add-btn");
+
+            button.addEventListener("click", () => {
+                count=count+1;
+                countDisplay.innerText=count;
+            });
+
+            let c=100;
+            const a=document.querySelector("#value");
+            const b=document.querySelector("#btn");
+
+            b.addEventListener("click", () => {
+                c=c-1;
+                a.innerText=c;
+            });
+            
+            
+    </script>
+    </body>
+</html>

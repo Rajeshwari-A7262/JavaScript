@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>My TASK</h2>
+    <div id="task"></div>
+
+    <script>
+        let tasks = ["study well","bulid project","exercise daily"];
+        let container = document.querySelector("#task");
+        
+        for(let task of tasks){
+            let div = document.createElement("div");
+            div.style.margin = "30px";
+
+            let checkbox = document.createElement("input");
+            checkbox.type = "checkbox";
+
+            let label = document.createElement("label");
+            label.innerText= "" + task;
+
+            div.appendChild(checkbox);
+            div.appendChild(label);
+            container.appendChild(div);
+        }
+    </script>
+    
+</body>
+</html>
